@@ -1,6 +1,5 @@
 ﻿# Azure Security Posture Reviewer
 
-![Focus](https://img.shields.io/badge/Focus-Azure%20Cloud%20Security-blue)
 ![Role](https://img.shields.io/badge/Role-Cloud%20Security-green)
 ![Status](https://img.shields.io/badge/Status-Portfolio%20Project-brightgreen)
 
@@ -10,14 +9,12 @@ Azure Security Posture Reviewer is a defensive cloud security project that revie
 
 ![Azure Security Posture Reviewer findings preview](docs/screenshots/report-preview.png)
 
-## Employer Review
+## At a glance
 
 | Area | Evidence |
 | --- | --- |
-| Target role | Cloud Security / Junior Cyber Security Analyst |
 | Strongest proof | Azure posture checks, example findings, remediation guide, unit tests |
 | Start here | [reports/example_findings.md](reports/example_findings.md) |
-| Deeper review | [docs/employer-review.md](docs/employer-review.md) |
 | Roadmap | [docs/roadmap.md](docs/roadmap.md) |
 
 It focuses on entry-level cloud security analyst skills:
@@ -28,10 +25,6 @@ It focuses on entry-level cloud security analyst skills:
 - Reviewing Key Vault soft-delete and purge protection.
 - Producing clear remediation guidance.
 - Testing posture checks against synthetic data.
-
-## Why This Helps Employers
-
-Cloud security roles need people who can explain risk clearly, not just run tools. This project shows I can review cloud configuration, prioritize findings, and write remediation advice a technical team can act on.
 
 ## Checks Included
 
