@@ -1,21 +1,13 @@
-﻿# Azure Security Posture Reviewer
+# Azure Security Posture Reviewer
 
-![Role](https://img.shields.io/badge/Role-Cloud%20Security-green)
-![Status](https://img.shields.io/badge/Status-Portfolio%20Project-brightgreen)
+[![CI](https://github.com/Khanu123/azure-security-posture-reviewer/actions/workflows/ci.yml/badge.svg)](https://github.com/Khanu123/azure-security-posture-reviewer/actions/workflows/ci.yml)
+![License](https://img.shields.io/badge/license-MIT-green)
 
 Azure Security Posture Reviewer is a defensive cloud security project that reviews safe exported Azure resource data for common misconfigurations.
 
 ## Screenshot
 
 ![Azure Security Posture Reviewer findings preview](docs/screenshots/report-preview.png)
-
-## At a glance
-
-| Area | Evidence |
-| --- | --- |
-| Strongest proof | Azure posture checks, example findings, remediation guide, unit tests |
-| Start here | [reports/example_findings.md](reports/example_findings.md) |
-| Roadmap | [docs/roadmap.md](docs/roadmap.md) |
 
 It focuses on entry-level cloud security analyst skills:
 
